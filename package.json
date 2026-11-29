@@ -1,32 +1,38 @@
 {
-    "name": "@kiln-js/cli",
-    "version": "0.4.3",
-    "type": "module",
-    "bin": {
-        "kiln": "./dist/index.js"
-    },
-    "files": [
-        "dist"
-    ],
-    "scripts": {
-        "build": "bun build ./src/index.ts --outdir ./dist --target node --packages external --banner '#!/usr/bin/env node' && tsc -p tsconfig.json --emitDeclarationOnly",
-        "typecheck": "tsc -p tsconfig.json --noEmit"
-    },
-    "repository": "github:kiln-js/cli",
-    "homepage": "https://kiln-js.vercel.app",
-    "dependencies": {
-        "@kiln-js/adapter-vercel": "*",
-        "@kiln-js/adapter-node": "*",
-        "@kiln-js/adapter-bun": "*",
-        "@kiln-js/core": "*",
-        "@kiln-js/server": "*",
-        "@kiln-js/vite-plugin": "*",
-        "cac": "^6.7.14",
-        "inquirer": "^9.3.7",
-        "vite": "5.4.21"
-    },
-    "devDependencies": {
-        "@types/inquirer": "^9.0.7",
-        "@types/node": "^26.6.11"
-    }
+    "name":  "@kiln-js/cli",
+    "version":  "0.4.3",
+    "type":  "module",
+    "bin":  {
+                "kiln":  "./dist/index.js"
+            },
+    "files":  [
+                  "dist"
+              ],
+    "scripts":  {
+                    "build":  "bun build ./src/index.ts --outdir ./dist --target node --packages external --banner \u0027#!/usr/bin/env node\u0027 \u0026\u0026 tsc -p tsconfig.json --emitDeclarationOnly",
+                    "typecheck":  "tsc -p tsconfig.json --noEmit"
+                },
+    "dependencies":  {
+                         "@kiln-js/adapter-vercel":  "^0.4.3",
+                         "@kiln-js/adapter-node":  "^0.4.3",
+                         "@kiln-js/adapter-bun":  "^0.4.3",
+                         "@kiln-js/core":  "^0.4.3",
+                         "@kiln-js/server":  "^0.4.3",
+                         "@kiln-js/vite-plugin":  "^0.4.3",
+                         "cac":  "^6.7.14",
+                         "inquirer":  "^9.3.7",
+                         "vite":  "5.4.21"
+                     },
+    "devDependencies":  {
+                            "@types/inquirer":  "^9.0.7",
+                            "@types/node":  "^26.6.11"
+                        },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/kiln-js/cli.git"
+                   },
+    "homepage":  "https://github.com/kiln-js/cli#readme",
+    "bugs":  {
+                 "url":  "https://github.com/kiln-js/cli/issues"
+             }
 }
